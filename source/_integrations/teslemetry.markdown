@@ -96,6 +96,7 @@ These are the entities available in the Teslemetry integration. Not all entities
 Entities in the device tracker platform specifically require the `Vehicle location` scope, and will appear unavailable otherwise.
 The **Charge on solar** switch and **Charge on solar lower limit** number are part of a Labs preview feature and only appear once you enable it, as described in [Charge on solar](#charge-on-solar) below.
 The **Enable keep accessory power** and **Disable keep accessory power** buttons are only created for vehicles on firmware 2025.38 or newer.
+The **Start battery preconditioning** and **Stop battery preconditioning** buttons warm the battery for fast charging, and are only created for vehicles on firmware 2026.44 or newer. The vehicle refuses to start when, for example, the battery is too low or a DC charger is already connected.
 
 ### Vehicles
 
@@ -176,6 +177,8 @@ Only vehicle controls send commands over Bluetooth. While a paired vehicle that 
 |Button|Honk horn|Yes|—|Yes|
 |Button|Keyless driving|Yes|—|Yes|
 |Button|Play fart|Yes|—|Yes|
+|Button|Start battery preconditioning|Yes|—|Yes|
+|Button|Stop battery preconditioning|Yes|—|Yes|
 |Button|Wake|Yes|—|Yes|
 |Climate|Cabin overheat protection|Yes|Both|Yes|
 |Climate|Climate|Yes|Both|Yes|
