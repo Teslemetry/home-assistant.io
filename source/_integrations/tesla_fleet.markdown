@@ -124,6 +124,7 @@ The {% term integration %} generates a private key automatically at `config/tesl
 ## Entities
 
 These are the entities available in the Tesla Fleet integration. Not all entities are enabled by default, and not all values are always available.
+The **Start battery preconditioning** and **Stop battery preconditioning** buttons warm the battery for fast charging. They are only created for vehicles that require [command signing](#command-signing), and not for vehicles that report firmware older than 2026.44. The vehicle refuses to start when, for example, the battery is too low or a DC charger is already connected.
 
 ### Vehicles
 
@@ -157,6 +158,8 @@ These are the entities available in the Tesla Fleet integration. Not all entitie
 | Button         | Honk horn                                  | Yes     |
 | Button         | Keyless driving                            | Yes     |
 | Button         | Play fart                                  | Yes     |
+| Button         | Start battery preconditioning              | Yes     |
+| Button         | Stop battery preconditioning               | Yes     |
 | Button         | Wake                                       | Yes     |
 | Climate        | Cabin overheat protection                  | No      |
 | Climate        | Climate                                    | Yes     |
