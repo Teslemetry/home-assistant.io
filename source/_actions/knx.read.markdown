@@ -2,6 +2,7 @@
 title: "Read from KNX bus"
 action: knx.read
 domain: knx
+response: optional
 description: "Sends GroupValueRead requests to the KNX bus."
 related_actions:
   - knx.send
@@ -9,7 +10,7 @@ related_actions:
   - knx.exposure_register
 ---
 
-The **Read from KNX bus** action sends a GroupValueRead request to one or more KNX group addresses. The response can be used in automations through the [KNX telegram](/integrations/knx/#telegram-trigger) trigger, and it is processed in KNX entities.
+The **KNX: Read from KNX bus** action sends a GroupValueRead request to one or more KNX group addresses. The response can be used in automations through the [KNX telegram](/integrations/knx/#telegram-trigger) trigger, and it is processed in KNX entities.
 
 This is useful when you want to actively ask a KNX device for its current value, for example to refresh a cover position after it has been moving for a while, instead of waiting for the device to report on its own.
 
@@ -78,6 +79,8 @@ address:
 {% endoptions_yaml %}
 
 ## Response data
+
+{% include actions/response.md %}
 
 When you set a `response_variable`, the action waits up to 2 seconds for the GroupValueResponse or GroupValueWrite telegram that answers the read request and returns it. Response data is only available for a single group address. If you provide a list of group addresses, the action fails with a validation error. If no answer arrives within the timeout, the action fails with the error `No response received for {address}`.
 
